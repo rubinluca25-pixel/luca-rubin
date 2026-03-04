@@ -1,0 +1,73 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+locale: 'it'
+
+collections:
+  - name: "contenuto"
+    label: "Contenuto Sito"
+    files:
+
+      - name: "info"
+        label: "Info Sito"
+        file: "data/content.json"
+        fields:
+          - label: "Sito"
+            name: "sito"
+            widget: "object"
+            fields:
+              - { label: "Nome", name: "nome", widget: "string" }
+              - { label: "Tagline", name: "tagline", widget: "string" }
+              - { label: "Descrizione", name: "descrizione", widget: "text" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Anno", name: "anno", widget: "string" }
+          - label: "Galleria Disegni"
+            name: "gallery"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Titolo", name: "titolo", widget: "string" }
+              - { label: "Anno", name: "anno", widget: "string" }
+              - { label: "Immagine", name: "immagine", widget: "image" }
+              - { label: "Proporzione (es. 3/4)", name: "ratio", widget: "string", default: "3/4" }
+          - label: "Fumetti"
+            name: "fumetti"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Titolo", name: "titolo", widget: "string" }
+              - { label: "Pagine", name: "pagine", widget: "number" }
+              - { label: "Anno", name: "anno", widget: "string" }
+              - { label: "Copertina", name: "copertina", widget: "image" }
+              - { label: "Premium (a pagamento)?", name: "premium", widget: "boolean", default: false }
+              - { label: "Prezzo (€)", name: "prezzo", widget: "number", required: false }
+              - { label: "Descrizione", name: "descrizione", widget: "text" }
+          - label: "Fotografie"
+            name: "foto"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Titolo", name: "titolo", widget: "string" }
+              - { label: "Immagine", name: "immagine", widget: "image" }
+          - label: "Video"
+            name: "video"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Titolo", name: "titolo", widget: "string" }
+              - { label: "Durata", name: "durata", widget: "string" }
+              - { label: "URL Video (YouTube/Vimeo)", name: "url", widget: "string", required: false }
+              - { label: "Thumbnail", name: "thumbnail", widget: "image", required: false }
+          - label: "Audio"
+            name: "audio"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Titolo", name: "titolo", widget: "string" }
+              - { label: "Tipo", name: "tipo", widget: "string" }
+              - { label: "Durata", name: "durata", widget: "string" }
+              - { label: "File Audio", name: "file", widget: "file" }

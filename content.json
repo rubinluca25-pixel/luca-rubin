@@ -1,0 +1,192 @@
+{
+  "sito": {
+    "nome": "Luca Rubin",
+    "tagline": "Artista · Fumettista · Narratore Visivo",
+    "descrizione": "Disegni, fumetti, fotografie, video e registrazioni audio.\nUn universo creativo in continua espansione — fatto di inchiostro, luce e suono.",
+    "email": "info@lucarubin.it",
+    "anno": "2024"
+  },
+  "gallery": [
+    {
+      "id": "g1",
+      "titolo": "Studio anatomico",
+      "anno": "2024",
+      "immagine": "uploads/disegno-01.jpg",
+      "ratio": "3/4"
+    },
+    {
+      "id": "g2",
+      "titolo": "Paesaggio urbano",
+      "anno": "2024",
+      "immagine": "uploads/disegno-02.jpg",
+      "ratio": "4/3"
+    },
+    {
+      "id": "g3",
+      "titolo": "Ritratto",
+      "anno": "2023",
+      "immagine": "uploads/disegno-03.jpg",
+      "ratio": "2/3"
+    },
+    {
+      "id": "g4",
+      "titolo": "Studio di luce",
+      "anno": "2023",
+      "immagine": "uploads/disegno-04.jpg",
+      "ratio": "1/1"
+    },
+    {
+      "id": "g5",
+      "titolo": "Figura in movimento",
+      "anno": "2024",
+      "immagine": "uploads/disegno-05.jpg",
+      "ratio": "3/4"
+    },
+    {
+      "id": "g6",
+      "titolo": "Natura morta",
+      "anno": "2023",
+      "immagine": "uploads/disegno-06.jpg",
+      "ratio": "4/5"
+    }
+  ],
+  "fumetti": [
+    {
+      "id": "f1",
+      "titolo": "Il Vuoto tra le Stelle",
+      "pagine": 48,
+      "anno": "2024",
+      "copertina": "uploads/fumetto-01.jpg",
+      "premium": false,
+      "prezzo": null,
+      "descrizione": "Un viaggio tra le stelle e il silenzio."
+    },
+    {
+      "id": "f2",
+      "titolo": "Radici",
+      "pagine": 32,
+      "anno": "2023",
+      "copertina": "uploads/fumetto-02.jpg",
+      "premium": false,
+      "prezzo": null,
+      "descrizione": "Una storia di origini e appartenenza."
+    },
+    {
+      "id": "f3",
+      "titolo": "L'Ultimo Confine",
+      "pagine": 96,
+      "anno": "2024",
+      "copertina": "uploads/fumetto-03.jpg",
+      "premium": true,
+      "prezzo": 8.90,
+      "descrizione": "Un'epopea ai margini del mondo conosciuto."
+    },
+    {
+      "id": "f4",
+      "titolo": "Notturno #1",
+      "pagine": 64,
+      "anno": "2024",
+      "copertina": "uploads/fumetto-04.jpg",
+      "premium": true,
+      "prezzo": 5.90,
+      "descrizione": "Il primo capitolo di una serie notturna."
+    },
+    {
+      "id": "f5",
+      "titolo": "Meridiane",
+      "pagine": 128,
+      "anno": "2023",
+      "copertina": "uploads/fumetto-05.jpg",
+      "premium": true,
+      "prezzo": 12.00,
+      "descrizione": "Un racconto lungo tra ombre e meridiani."
+    },
+    {
+      "id": "f6",
+      "titolo": "Primo Capitolo",
+      "pagine": 16,
+      "anno": "2024",
+      "copertina": "uploads/fumetto-06.jpg",
+      "premium": false,
+      "prezzo": null,
+      "descrizione": "L'inizio di tutto. Un assaggio gratuito."
+    }
+  ],
+  "foto": [
+    { "id": "p1", "titolo": "Foto 01", "immagine": "uploads/foto-01.jpg" },
+    { "id": "p2", "titolo": "Foto 02", "immagine": "uploads/foto-02.jpg" },
+    { "id": "p3", "titolo": "Foto 03", "immagine": "uploads/foto-03.jpg" },
+    { "id": "p4", "titolo": "Foto 04", "immagine": "uploads/foto-04.jpg" },
+    { "id": "p5", "titolo": "Foto 05", "immagine": "uploads/foto-05.jpg" },
+    { "id": "p6", "titolo": "Foto 06", "immagine": "uploads/foto-06.jpg" },
+    { "id": "p7", "titolo": "Foto 07", "immagine": "uploads/foto-07.jpg" },
+    { "id": "p8", "titolo": "Foto 08", "immagine": "uploads/foto-08.jpg" }
+  ],
+  "video": [
+    {
+      "id": "v1",
+      "titolo": "Process video — Fumetto #3",
+      "durata": "12:40",
+      "url": "",
+      "thumbnail": "uploads/video-01.jpg"
+    },
+    {
+      "id": "v2",
+      "titolo": "Studio di disegno — Ritratto",
+      "durata": "8:22",
+      "url": "",
+      "thumbnail": "uploads/video-02.jpg"
+    },
+    {
+      "id": "v3",
+      "titolo": "Behind the scenes — Mostra 2023",
+      "durata": "5:10",
+      "url": "",
+      "thumbnail": "uploads/video-03.jpg"
+    },
+    {
+      "id": "v4",
+      "titolo": "Timelapse — Illustrazione completa",
+      "durata": "3:55",
+      "url": "",
+      "thumbnail": "uploads/video-04.jpg"
+    }
+  ],
+  "audio": [
+    {
+      "id": "a1",
+      "titolo": "Lettura — L'Ultimo Confine, Capitolo I",
+      "tipo": "Lettura · Registrazione",
+      "durata": "12:34",
+      "file": "uploads/audio-01.mp3"
+    },
+    {
+      "id": "a2",
+      "titolo": "Intervista — Processo creativo",
+      "tipo": "Podcast · Intervista",
+      "durata": "38:20",
+      "file": "uploads/audio-02.mp3"
+    },
+    {
+      "id": "a3",
+      "titolo": "Soundtrack — Il Vuoto tra le Stelle",
+      "tipo": "Musica · Colonna sonora",
+      "durata": "4:15",
+      "file": "uploads/audio-03.mp3"
+    },
+    {
+      "id": "a4",
+      "titolo": "Appunti di lavorazione — Fumetti vol. 2",
+      "tipo": "Making of · Note di regia",
+      "durata": "22:07",
+      "file": "uploads/audio-04.mp3"
+    },
+    {
+      "id": "a5",
+      "titolo": "Talk — Disegnare personaggi complessi",
+      "tipo": "Conferenza · Talk",
+      "durata": "52:44",
+      "file": "uploads/audio-05.mp3"
+    }
+  ]
+}
